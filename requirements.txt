@@ -1,2 +1,11 @@
 streamlit
 opencv-python-headless
+numpy
+pandas
+pillow
+streamlit-webrtc
+av
+mediapipe
+scipy
+deepface
+tf-keras
